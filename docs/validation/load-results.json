@@ -1,0 +1,9 @@
+{
+  "requests": 10000,
+  "valid": 10000,
+  "stored": 10000,
+  "p95_roundtrip_ms": 27.24809999926947,
+  "max_roundtrip_ms": 39.69940001843497,
+  "duration_seconds": 119.73752409999724,
+  "origin": "packaged-executable HTTP loopback; not physical device latency"
+}

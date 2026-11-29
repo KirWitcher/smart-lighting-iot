@@ -1,0 +1,380 @@
+[
+  {
+    "scenario": "S1",
+    "method": "Threshold",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 140.30023148148146,
+      "sd": 0.8710767640492836
+    },
+    "estimatedEnergyWh": {
+      "mean": 14.416666666666604,
+      "sd": 0.11400316082904494
+    },
+    "significantChanges": {
+      "mean": 552,
+      "sd": 4.69041575982343
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 54.0,
+      "sd": 0.3908679799852848
+    },
+    "commands": {
+      "mean": 552,
+      "sd": 4.69041575982343
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S1",
+    "method": "Proportional",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 3.261557576208924,
+      "sd": 0.0860003843639265
+    },
+    "estimatedEnergyWh": {
+      "mean": 13.154446749748276,
+      "sd": 0.04032120244413566
+    },
+    "significantChanges": {
+      "mean": 6,
+      "sd": 0.0
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 41.53333333333333,
+      "sd": 5.528210479993603
+    },
+    "commands": {
+      "mean": 129.6,
+      "sd": 12.421755109484328
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S1",
+    "method": "FuzzyMamdani",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 27.181960138259363,
+      "sd": 0.1963082434769716
+    },
+    "estimatedEnergyWh": {
+      "mean": 15.287748211366814,
+      "sd": 0.16698380029618318
+    },
+    "significantChanges": {
+      "mean": 6,
+      "sd": 0.0
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 13.733333333333333,
+      "sd": 3.0013885675355887
+    },
+    "commands": {
+      "mean": 26.4,
+      "sd": 1.51657508881031
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S2",
+    "method": "Threshold",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 147.73333333333335,
+      "sd": 0.5962847939999474
+    },
+    "estimatedEnergyWh": {
+      "mean": 15.913888888888874,
+      "sd": 0.08695819912500248
+    },
+    "significantChanges": {
+      "mean": 586.8,
+      "sd": 3.03315017762062
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 48.86666666666667,
+      "sd": 0.2981423969999711
+    },
+    "commands": {
+      "mean": 586.8,
+      "sd": 3.03315017762062
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "scenario": "S2",
+    "method": "Proportional",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 3.2222387194292472,
+      "sd": 0.09259682872389934
+    },
+    "estimatedEnergyWh": {
+      "mean": 16.94024957610869,
+      "sd": 0.04032120244413267
+    },
+    "significantChanges": {
+      "mean": 7,
+      "sd": 0.7071067811865476
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 52.63333333333333,
+      "sd": 5.208699987094243
+    },
+    "commands": {
+      "mean": 134.4,
+      "sd": 8.988882021697693
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": [
+      25,
+      30,
+      25,
+      30,
+      25
+    ]
+  },
+  {
+    "scenario": "S2",
+    "method": "FuzzyMamdani",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 28.809624215304037,
+      "sd": 0.13225967608740882
+    },
+    "estimatedEnergyWh": {
+      "mean": 14.240730979067592,
+      "sd": 0.012858579619598746
+    },
+    "significantChanges": {
+      "mean": 5.4,
+      "sd": 0.5477225575051661
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 100,
+      "sd": 0.0
+    },
+    "commands": {
+      "mean": 7.4,
+      "sd": 0.8944271909999159
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "scenario": "S3",
+    "method": "Threshold",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 39.59645198329935,
+      "sd": 0.25405669042062146
+    },
+    "estimatedEnergyWh": {
+      "mean": 3.527777777777834,
+      "sd": 0.0343732463076788
+    },
+    "significantChanges": {
+      "mean": 104,
+      "sd": 1.4142135623730951
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 91.33333333333333,
+      "sd": 0.11785113019775624
+    },
+    "commands": {
+      "mean": 104,
+      "sd": 1.4142135623730951
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S3",
+    "method": "Proportional",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 7.132377400091508,
+      "sd": 0.25394467352066386
+    },
+    "estimatedEnergyWh": {
+      "mean": 2.9319986101138524,
+      "sd": 0.04014946909322553
+    },
+    "significantChanges": {
+      "mean": 1,
+      "sd": 0.0
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 50.63333333333333,
+      "sd": 1.9628494027249732
+    },
+    "commands": {
+      "mean": 301.8,
+      "sd": 9.5236547606473
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S3",
+    "method": "FuzzyMamdani",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 14.17164682974253,
+      "sd": 0.08545849221342487
+    },
+    "estimatedEnergyWh": {
+      "mean": 2.067776219789611,
+      "sd": 0.03028060278036666
+    },
+    "significantChanges": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 65.53333333333333,
+      "sd": 0.4915960401250897
+    },
+    "commands": {
+      "mean": 2.2,
+      "sd": 0.4472135954999579
+    },
+    "degradedIntervals": {
+      "mean": 0,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S4",
+    "method": "Threshold",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 150.80083081933003,
+      "sd": 2.951797606894208
+    },
+    "estimatedEnergyWh": {
+      "mean": 15.563888888888878,
+      "sd": 0.6688224692475553
+    },
+    "significantChanges": {
+      "mean": 530.4,
+      "sd": 0.8944271909999159
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 50.06666666666666,
+      "sd": 2.2931056088486916
+    },
+    "commands": {
+      "mean": 530.4,
+      "sd": 0.8944271909999159
+    },
+    "degradedIntervals": {
+      "mean": 60,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S4",
+    "method": "Proportional",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 3.7531738355596165,
+      "sd": 0.2841777054074433
+    },
+    "estimatedEnergyWh": {
+      "mean": 20.701380907942582,
+      "sd": 0.056685569436429335
+    },
+    "significantChanges": {
+      "mean": 5.6,
+      "sd": 0.5477225575051661
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 51.36666666666667,
+      "sd": 5.726885909656508
+    },
+    "commands": {
+      "mean": 124.4,
+      "sd": 6.268971207462991
+    },
+    "degradedIntervals": {
+      "mean": 60,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  },
+  {
+    "scenario": "S4",
+    "method": "FuzzyMamdani",
+    "n": 5,
+    "occupiedMaeLux": {
+      "mean": 25.969276220536198,
+      "sd": 0.2910806883236888
+    },
+    "estimatedEnergyWh": {
+      "mean": 19.769976757508733,
+      "sd": 0.01677088811544115
+    },
+    "significantChanges": {
+      "mean": 4.6,
+      "sd": 0.5477225575051661
+    },
+    "occupiedBelowTargetPercent": {
+      "mean": 69.2,
+      "sd": 0.21730674684008738
+    },
+    "commands": {
+      "mean": 20,
+      "sd": 1.224744871391589
+    },
+    "degradedIntervals": {
+      "mean": 60,
+      "sd": 0.0
+    },
+    "reactionSecondsS2": null
+  }
+]

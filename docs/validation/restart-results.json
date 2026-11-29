@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "packagedExecutableRestart": true,
+  "sessionSurvived": true,
+  "state": {
+    "Observations": 20012,
+    "Experiments": 4,
+    "Accounts": 2,
+    "Devices": 9,
+    "zones": [
+      {
+        "id": "zone_01",
+        "targetLux": 400,
+        "method": "FuzzyMamdani",
+        "measuredLux": 299
+      },
+      {
+        "id": "zone_02",
+        "targetLux": 400,
+        "method": "FuzzyMamdani",
+        "measuredLux": 294
+      },
+      {
+        "id": "zone_03",
+        "targetLux": 400,
+        "method": "FuzzyMamdani",
+        "measuredLux": 295
+      }
+    ]
+  }
+}

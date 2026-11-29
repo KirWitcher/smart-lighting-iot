@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-11-29T15:00:43.964Z",
+  "javascriptErrors": [],
+  "mobileOverflow": false,
+  "userAdminHidden": true,
+  "screenshots": [
+    "01-login.png",
+    "02-overview.png",
+    "03-manual-mode.png",
+    "04-sensor-observations.png",
+    "05-decision-journal.png",
+    "06-experiment-S1.png",
+    "07-experiment-S3.png",
+    "08-settings.png",
+    "09-mobile.png",
+    "10-user-role.png",
+    "11-compare.png",
+    "12-unit-report.png",
+    "13-acceptance-report.png",
+    "14-brightness-S3.png"
+  ]
+}

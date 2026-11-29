@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "observationsCompared": 200,
+  "observationsExported": 6680,
+  "decisionsExported": 6677,
+  "zoneFilter": true,
+  "timeBoundsUtcMilliseconds": [
+    1795877921548,
+    1795964321548
+  ]
+}

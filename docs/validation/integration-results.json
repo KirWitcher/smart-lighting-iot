@@ -1,0 +1,121 @@
+{
+  "timestamp": "2026-11-29T14:58:22.649984+00:00",
+  "passed": 21,
+  "failed": 0,
+  "tests": [
+    {
+      "id": "AUTH-01",
+      "name": "Anonymous denied",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-02",
+      "name": "Invalid password denied",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-03",
+      "name": "Admin login",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-04",
+      "name": "User login",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-05",
+      "name": "User cannot run experiments",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-06",
+      "name": "User cannot modify configuration",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-07",
+      "name": "CSRF custom header required",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-08",
+      "name": "User can issue manual command",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-09",
+      "name": "Undefined enum rejected",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-01",
+      "name": "Malformed payload rejected",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-02",
+      "name": "Manual limits enforced",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-03",
+      "name": "Valid sensor creates decision",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-04",
+      "name": "Duplicate does not create command",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-05",
+      "name": "Stale message logged",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-06",
+      "name": "Invalid message logged",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-07",
+      "name": "CSV contains UTC and model provenance",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-08",
+      "name": "Comparison isolated",
+      "status": "passed"
+    },
+    {
+      "id": "EX-HTTP-01",
+      "name": "20 trials reproduce with immutable IDs",
+      "status": "passed"
+    },
+    {
+      "id": "AUTH-10",
+      "name": "Security denials are audited",
+      "status": "passed"
+    },
+    {
+      "id": "PERF-01",
+      "name": "10000 valid events persisted without loss",
+      "status": "passed"
+    },
+    {
+      "id": "PERF-02",
+      "name": "P95 HTTP roundtrip under 2000 ms",
+      "status": "passed"
+    }
+  ],
+  "load": {
+    "requests": 10000,
+    "valid": 10000,
+    "stored": 10000,
+    "p95_roundtrip_ms": 27.24809999926947,
+    "max_roundtrip_ms": 39.69940001843497,
+    "duration_seconds": 119.73752409999724,
+    "origin": "packaged-executable HTTP loopback; not physical device latency"
+  }
+}
